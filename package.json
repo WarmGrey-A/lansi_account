@@ -1,0 +1,34 @@
+{
+  "name": "order-ledger",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.5.2",
+    "antd": "^5.22.0",
+    "dayjs": "^1.11.13",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.2",
+    "less": "^4.2.0",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.8"
+  },
+  "fde": {
+    "appKey": "order-ledger",
+    "appName": "订单台账管理",
+    "appDescription": "AI驱动的智能订单数据管理，支持PDF解析、AI提取、Excel导出",
+    "iconUrl": ""
+  }
+}

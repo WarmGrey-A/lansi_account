@@ -1,0 +1,89 @@
+.uploadDialog {
+  :global {
+    .ant-upload-drag {
+      border-radius: 12px;
+      padding: 24px;
+    }
+  }
+}
+
+.fileList {
+  max-height: 180px;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 12px;
+
+  .fileItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 0;
+    font-size: 13px;
+
+    .fileInfo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .fileName {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .fileSize {
+      color: #94a3b8;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+  }
+}
+
+.progressArea {
+  text-align: center;
+  padding: 24px 0;
+
+  .progressText {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #1e293b;
+  }
+}
+
+.statusList {
+  max-height: 200px;
+  overflow-y: auto;
+  margin-top: 12px;
+
+  .statusItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 8px;
+    border-radius: 6px;
+    background: #f8fafc;
+    margin-bottom: 4px;
+    font-size: 13px;
+
+    .statusLeft {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .statusLabel {
+      font-size: 12px;
+      color: #64748b;
+      flex-shrink: 0;
+    }
+  }
+}
+
+.doneArea {
+  text-align: center;
+  padding: 24px 0;
+}

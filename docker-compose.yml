@@ -1,0 +1,23 @@
+services:
+  order-ledger:
+    build: .
+    image: order-ledger
+    container_name: order-ledger
+    ports:
+      - "${HOST_PORT}:3000"
+    environment:
+      - NODE_ENV=production
+      - SERVER_PORT=3000
+      - NACOS_SERVER=nacos:8848
+      - NACOS_SERVICE_NAME=order-ledger
+      - NACOS_NAMESPACE=public
+      - NACOS_USERNAME=nacos
+      - NACOS_PASSWORD=nacos
+      - LLM_BASE_URL=cube-llm:11435/v1
+      - LLM_MODEL_CHAT=Qwen3.6-35B-A3B
+    networks:
+      - cube-network
+
+networks:
+  cube-network:
+    external: true
